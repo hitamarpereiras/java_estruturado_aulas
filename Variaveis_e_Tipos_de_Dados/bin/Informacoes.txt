@@ -1,0 +1,59 @@
+Variáveis Primitivas
+
+As variáveis do tipo primitivo em Java ocupam um espaço fixo na memória. Isso significa que, uma vez declaradas, elas não possuem tamanho variável, pois cada tipo primitivo tem um tamanho definido pela linguagem.
+
+Essas variáveis armazenam valores simples e não possuem métodos ou comportamentos associados, diferente dos tipos de referência (como String ou ArrayList).
+
+As variáveis primitivas em Java são divididas em 4 grupos principais:
+
+1️⃣ Tipos Inteiros
+
+Usados para armazenar números inteiros, positivos ou negativos, sem casas decimais.
+
+Tipos inteiros:
+
+byte → 8 bits
+
+short → 16 bits
+
+int → 32 bits
+
+long → 64 bits
+
+📌 O tipo mais utilizado é o int. O long é usado quando os valores são muito grandes.
+
+2️⃣ Ponto Flutuante (Decimais)
+
+Usados para armazenar números com casas decimais.
+
+Tipos:
+
+float → 32 bits
+
+double → 64 bits
+
+📌 O double é o mais recomendado, pois possui maior precisão.
+
+3️⃣ Caracteres
+
+Usado para armazenar um único caractere.
+
+Tipo:
+
+char → 16 bits (Unicode)
+
+📌 O char armazena apenas um caractere, como 'A', '1' ou '@'.
+
+4️⃣ Booleanos
+
+Usados para armazenar valores lógicos.
+
+Tipo:
+
+boolean → true ou false
+
+📌 Muito utilizado em condições e estruturas de controle, como if, while e for.
+
+✅ Conclusão
+
+As variáveis primitivas são fundamentais em Java, pois oferecem melhor desempenho, ocupam menos memória e são ideais para armazenar dados simples.
